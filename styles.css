@@ -288,6 +288,8 @@ img { max-width: 100%; height: auto; display: block; }
 .hero-dates { font-size: 16px; color: rgba(255,255,255,0.88); }
 .hero-dates b { color: var(--green); font-weight: 500; }
 .hero-dates p + p { margin-top: 4px; }
+.hero-dates .hero-contact { margin-top: 14px; font-size: 14px; color: rgba(255,255,255,0.7); }
+.hero-dates .hero-contact a { color: var(--green); text-decoration: underline; }
 @media (max-width: 600px) {
   .hero-dates span { display: block; }
   .hero-dates .sep { display: none; }
